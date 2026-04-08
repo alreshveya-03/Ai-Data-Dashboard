@@ -123,6 +123,4 @@ Edit these in `llm_helper.py`:
 
 ---
 
-## 📄 License
 
-MIT — free to use, modify, and distribute.
